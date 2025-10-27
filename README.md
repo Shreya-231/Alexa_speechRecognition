@@ -53,3 +53,51 @@ pip install pyaudio
 Go to Google AI Studio
 Create or get your Gemini API Key
 Replace your key inside the code:
+
+🗝️ API Configuration
+🔹 Gemini AI API Key
+
+1. Create or get your Gemini API Key.
+2. Replace your key inside the code:
+  ```bash
+genai.configure(api_key="YOUR_GEMINI_API_KEY")
+```
+🔹 NewsAPI Key
+
+1. Visit https://newsapi.org/ and create an account.
+2. Get your API key.
+3. Replace the key in the code:
+   ```bash
+   newsapi = "YOUR_NEWS_API_KEY"
+   ```
+
+🎵 Music List Setup
+
+Create a file named musicList.py in the same directory:
+```bash
+music = {
+    "believer": "https://www.youtube.com/watch?v=7wtfhZwyrcc",
+    "shapeofyou": "https://www.youtube.com/watch?v=JGwWNGJdvx8"
+}
+```
+🗣️ How to Use
+
+Run the program:
+```bash
+python main.py
+```
+2. Wait for it to say “Initializing Alexa...”
+
+3. Say “Alexa” to wake it up.
+
+4. Give your command, such as:
+
+“Open Google”
+
+“Play believer”
+
+“Tell me the news”
+
+“Who is Albert Einstein?”
+
+“Open YouTube”
